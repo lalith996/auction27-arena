@@ -3357,6 +3357,128 @@ function trend(g, id) {
   );
   return (4 + ratio) / (4 + recent.length);
 }
+var tiers = ["Marquee", "Established", "Squad", "Emerging"];
+var tierShare = [0.03, 0.1, 0.3, 1];
+var bands = {
+  // [low, high] for overseas, capped Indian, uncapped Indian
+  Marquee: [
+    [500, 1100],
+    [600, 1200],
+    [500, 900]
+  ],
+  Established: [
+    [300, 600],
+    [350, 700],
+    [200, 450]
+  ],
+  Squad: [
+    [200, 450],
+    [200, 500],
+    [80, 300]
+  ],
+  Emerging: [
+    [0, 200],
+    [0, 200],
+    [0, 80]
+  ]
+};
+var auctionPool = players.filter((p) => !p.mini).map((p) => p.id).sort((a, b) => stats[b].strength - stats[a].strength || a - b);
+var tierFloor = tierShare.map(
+  (share) => stats[auctionPool[Math.min(auctionPool.length - 1, Math.ceil(share * auctionPool.length) - 1)]].strength
+);
+var category = players.map((p) => {
+  const q = stats[p.id].strength, tier = Math.max(
+    0,
+    tierFloor.findIndex((floor2) => q >= floor2)
+  ), top = tier ? tierFloor[tier - 1] : 1, position = Math.min(
+    1,
+    Math.max(0, (q - tierFloor[tier]) / Math.max(0.01, top - tierFloor[tier]))
+  ), [low, high] = bands[tiers[tier]][p.foreign ? 0 : p.cap ? 1 : 2], floor = Math.max(low, p.base);
+  return {
+    tier,
+    label: tiers[tier] + (p.foreign ? " overseas" : p.cap ? " capped" : " uncapped"),
+    anchor: Math.max(
+      p.base,
+      Math.round((floor + (Math.max(floor, high) - floor) * position) / 5) * 5
+    )
+  };
+});
+var indexMemo = /* @__PURE__ */ new WeakMap();
+function marketIndex(g) {
+  const key = g.sold.length + ":" + g.round + ":" + g.queue.length, memo = indexMemo.get(g);
+  if (memo?.key === key) return memo.value;
+  const open2 = teamIds.reduce((v, t) => v + Math.max(0, 25 - g.teams[t].ids.length), 0), cash = teamIds.reduce((v, t) => v + g.teams[t].cash, 0), demand = g.queue.concat(g.pending).map((i) => category[i].anchor).sort((a, b) => b - a).slice(0, open2).reduce((v, x) => v + x, 0);
+  const value = Math.min(1.6, Math.max(0.8, 1 + 0.45 * (cash / Math.max(1, demand) - 1)));
+  indexMemo.set(g, { key, value });
+  return value;
+}
+var moods = [
+  {
+    name: "Pace famine",
+    note: "Overseas quicks are scarce; desks chase them hard.",
+    lift: (i) => players[i].foreign && players[i].role === "Pacer" ? 1.35 : 1
+  },
+  {
+    name: "Spin-friendly season",
+    note: "Slow pitches make proven spinners premium.",
+    lift: (i) => players[i].role === "Spinner" ? 1.3 : 1
+  },
+  {
+    name: "Finisher hunt",
+    note: "Desks want power at the death: batters and keepers rise.",
+    lift: (i) => ["Batter", "Keeper"].includes(players[i].role) ? 1.2 : 1
+  },
+  {
+    name: "All-rounder premium",
+    note: "Two-skill players stretch thin squads further.",
+    lift: (i) => players[i].role === "All-rounder" ? 1.25 : 1
+  },
+  {
+    name: "Youth movement",
+    note: "Uncapped Indian talent draws long bidding.",
+    lift: (i) => !players[i].cap ? 1.4 : 1
+  },
+  {
+    name: "Home core",
+    note: "Capped Indians are prized; overseas demand cools.",
+    lift: (i) => players[i].foreign ? 0.9 : players[i].cap ? 1.2 : 1
+  },
+  { name: "Tight purses", note: "Desks are cautious; prices settle lower.", lift: () => 0.88 },
+  { name: "Big-money room", note: "Owners have licence to spend.", lift: () => 1.15 }
+];
+function pickMoods(seed) {
+  const first = Math.floor(roll(seed + "mood") * moods.length);
+  let second = Math.floor(roll(seed + "mood2") * (moods.length - 1));
+  if (second >= first) second++;
+  if ([first, second].sort().join() === "6,7") second = (first + 3) % 6;
+  return [first, second];
+}
+var moodLift = (g, id) => (g.market ?? []).reduce((v, m) => v * (moods[m]?.lift(id) ?? 1), 1);
+function scarcity(g, id) {
+  const p = players[id], r = roles.indexOf(p.role), tier = category[id].tier;
+  const supply = g.queue.concat(g.pending).filter(
+    (i) => players[i].role === p.role && players[i].foreign === p.foreign && category[i].tier <= tier + 1
+  ).length;
+  const demand = teamIds.filter((t) => {
+    const team = g.teams[t];
+    return count(team.ids, (x) => x.role === p.role) < roleGoals[r] && limit(team, id) >= category[id].anchor * 0.5;
+  }).length;
+  return Math.min(1.4, Math.max(0.8, ((demand + 1) / (supply + 1)) ** 0.35));
+}
+function budgetPlan(g, t, id) {
+  const team = g.teams[t], p = players[id], index = marketIndex(g), left = g.queue.concat(g.pending).filter((x) => x !== id);
+  let committed = 0, spots = 0;
+  roles.forEach((role, i) => {
+    const need = roleGoals[i] - count(team.ids, (x) => x.role === role) - (role === p.role ? 1 : 0);
+    if (need <= 0) return;
+    const options = left.filter((x) => players[x].role === role && limit(team, x) >= players[x].base).map((x) => category[x].anchor).sort((a, b) => a - b);
+    const pick = options.slice(Math.floor(options.length * 0.6)).slice(-need);
+    committed += pick.reduce((v, x) => v + x * index, 0);
+    spots += need;
+  });
+  const filler = Math.max(0, 18 - team.ids.length - 1 - spots) * 30;
+  return Math.max(p.base, Math.round(team.cash - committed - filler));
+}
 function appraisal(g, t, id) {
   const p = players[id], team = g.teams[t], r = roles.indexOf(p.role), depth = count(team.ids, (x) => x.role === p.role);
   const gap = roleGoals[r] - depth;
@@ -3376,6 +3498,21 @@ function appraisal(g, t, id) {
     p.base,
     team.cash * (g.mode === "mega" ? 0.11 + 0.42 / Math.max(1, 21 - team.ids.length) : 0.34 + 0.5 / Math.max(1, 22 - team.ids.length))
   );
+  if (g.mode === "mini") {
+    const c = category[id], open2 = Math.max(1, 25 - team.ids.length), league = teamIds.reduce((v, x) => v + g.teams[x].cash, 0) / Math.max(
+      1,
+      teamIds.reduce((v, x) => v + Math.max(0, 25 - g.teams[x].ids.length), 0)
+    ), health = Math.min(1.1, Math.max(0.9, 1 + 0.2 * (team.cash / open2 / Math.max(1, league) - 1))), price = c.anchor * marketIndex(g) * (gap > 0 ? 1.1 : 0.65) * scarcity(g, id) * moodLift(g, id) * health * Math.sqrt(plans[t][r]) * (p.foreign && count(team.ids, (x) => x.foreign) > 5 ? 0.85 : 1);
+    return {
+      gap,
+      supply,
+      market,
+      depth,
+      competing,
+      rivalry,
+      value: Math.min(limit(team, id), Math.max(p.base, Math.round(price / 5) * 5))
+    };
+  }
   return {
     gap,
     supply,
@@ -3415,16 +3552,16 @@ function ceiling(e, t, id) {
   if (available < p.base) return 0;
   return Math.min(
     available,
-    // No single mini-auction signing may take more than 45% of the purse left.
-    g.mode === "mini" ? Math.max(p.base, Math.round(team.cash * 0.45 / 5) * 5) : available,
+    // Desks only stretch as far as their plan for the remaining gaps allows.
+    g.mode === "mini" ? budgetPlan(g, t, id) : available,
     Math.max(
       p.base,
       Math.round(
-        (priority === 0 ? 1.1 : priority > 0 ? 1.03 : 1) * (plan?.adjust ?? 1) * (g.mode === "mini" ? (
-          // Hype lifts proven players a team still needs; it never adds flat money to weak lots.
-          a.value * (0.9 + 0.15 * buzz + (buzz > 0.9 && a.gap > 0 ? 0.6 * stats[id].strength : 0) + // Deep purses per open slot pay up for quality instead of finishing with idle money.
-          Math.min(2, Math.max(0, team.cash / Math.max(1, open2) - 120) / 260) * 3.4 * stats[id].strength ** 2 * (a.gap > 0 ? 1 : 0.8))
-        ) : a.value) * (g.mode === "mini" ? 0.85 + 0.3 * roll(key + "max") : 0.7 + 0.74 * roll(key + "max"))
+        (priority === 0 ? g.mode === "mini" ? 1.05 : 1.1 : priority > 0 ? 1.03 : 1) * (plan?.adjust ?? 1) * (g.mode === "mini" ? (
+          // A bidding war only lifts top-tier lots that the desk still needs.
+          a.value * (buzz > 0.9 && a.gap > 0 && category[id].tier <= 1 ? 1.1 : 1) * // Room personality: some owners chase, some hold back (private to this desk).
+          [1.06, 1, 0.94][Math.floor(roll(e.seed + "temper" + t) * 3)]
+        ) : a.value) * (g.mode === "mini" ? 0.9 + 0.2 * roll(key + "max") : 0.7 + 0.74 * roll(key + "max"))
       )
     )
   );
@@ -3481,7 +3618,8 @@ function create(mode, humans, seed) {
       tied: [],
       premium: 0,
       via: "",
-      paused: false
+      paused: false,
+      market: mode === "mini" ? pickMoods(seed) : []
     }
   };
   if (mode === "mini") order(e);
@@ -3838,7 +3976,7 @@ function strategy(g, t, note) {
   const substitute = order2.find((i) => players[i].role === p.role);
   const pivot = substitute !== void 0 && stats[substitute].strength >= stats[id].strength * 0.94 && pressure >= 2;
   const scarce = a.gap > 0 && a.supply < 3;
-  const adjust = (current?.order.includes(id) || current?.role === p.role ? current.factor : 1) * (pivot ? 0.89 : scarce ? 1.12 : 1);
+  const adjust = (current?.order.includes(id) || current?.role === p.role ? current.factor : 1) * (pivot ? 0.89 : scarce && g.mode !== "mini" ? 1.12 : 1);
   const maxSpend = Math.max(0, Math.min(allowed, team.cash - report.reserve));
   const ceiling2 = Math.min(maxSpend, Math.round(a.value * adjust / 5) * 5);
   const pursue = ceiling2 >= (g.leader === t || g.actor === t ? g.price : ask(g)) && !g.passed.includes(t) && g.phase !== "hammer";
