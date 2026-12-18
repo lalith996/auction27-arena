@@ -3401,7 +3401,13 @@ function ceiling(e, t, id) {
   const note = e.advice[t];
   const priority = e.books[t].indexOf(id);
   const chosen = priority === 0 && a.gap > 0 || note && note.expires >= g.sold.length && note.order.includes(id);
-  if (!chosen && roll(key) > likely && !(g.round >= 2 && short && !p.foreign)) return 0;
+  const depth = roles.map((role) => count(team.ids, (x) => x.role === role)), r = roles.indexOf(p.role), open2 = 25 - team.ids.length, gaps = depth.reduce((v, d, i) => v + Math.max(0, roleGoals[i] - d), 0);
+  if (g.mode === "mini" && a.gap <= 0 && open2 <= gaps) return 0;
+  if (g.mode === "mini" && depth[r] >= roleGoals[r] + 2 && stats[id].strength < 0.65) return 0;
+  if (g.mode === "mini" && g.round < 2 && stats[id].strength < 0.3 && team.cash / Math.max(1, open2) > 250)
+    return 0;
+  const needed = g.mode === "mini" && stats[id].strength >= 0.45 && (a.gap > 0 || open2 > gaps);
+  if (!chosen && !needed && roll(key) > likely && !(g.round >= 2 && short && !p.foreign)) return 0;
   const plan = id === g.queue[0] && g.phase !== "nominate" ? strategy(g, t, note) : void 0;
   const protectedFunds = e.books[t].filter((i) => i !== id && players[i].role !== p.role).slice(0, 2).reduce((v, i) => v + players[i].base, 0);
   const reserve = short && g.round >= 2 ? 0 : Math.max(protectedFunds, plan?.reserve ?? 0);
@@ -3416,12 +3422,9 @@ function ceiling(e, t, id) {
       Math.round(
         (priority === 0 ? 1.1 : priority > 0 ? 1.03 : 1) * (plan?.adjust ?? 1) * (g.mode === "mini" ? (
           // Hype lifts proven players a team still needs; it never adds flat money to weak lots.
-          a.value * (0.9 + 0.15 * buzz + (buzz > 0.9 && a.gap > 0 ? 0.6 * stats[id].strength : 0) + // Deep purses per open slot spend on needs rather than finish with idle money.
-          (a.gap > 0 ? Math.min(
-            0.6,
-            Math.max(0, team.cash / Math.max(1, 25 - team.ids.length) - 150) / 800
-          ) : 0))
-        ) : a.value) * (0.7 + 0.74 * roll(key + "max"))
+          a.value * (0.9 + 0.15 * buzz + (buzz > 0.9 && a.gap > 0 ? 0.6 * stats[id].strength : 0) + // Deep purses per open slot pay up for quality instead of finishing with idle money.
+          Math.min(2, Math.max(0, team.cash / Math.max(1, open2) - 120) / 260) * 3.4 * stats[id].strength ** 2 * (a.gap > 0 ? 1 : 0.8))
+        ) : a.value) * (g.mode === "mini" ? 0.85 + 0.3 * roll(key + "max") : 0.7 + 0.74 * roll(key + "max"))
       )
     )
   );
