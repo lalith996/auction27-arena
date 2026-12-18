@@ -1,0 +1,8 @@
+{
+  "name": "auction27-arena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Auction 27 Cricket Arena: static page + in-memory room server",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.cjs", "build": "echo prebuilt" }
+}
