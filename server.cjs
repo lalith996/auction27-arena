@@ -3409,12 +3409,18 @@ function ceiling(e, t, id) {
   if (available < p.base) return 0;
   return Math.min(
     available,
+    // No single mini-auction signing may take more than 45% of the purse left.
+    g.mode === "mini" ? Math.max(p.base, Math.round(team.cash * 0.45 / 5) * 5) : available,
     Math.max(
       p.base,
       Math.round(
-        (priority === 0 ? 1.1 : priority > 0 ? 1.03 : 1) * (plan?.adjust ?? 1) * (g.mode === "mini" ? Math.min(
-          Math.max(p.base, team.cash * 0.64),
-          a.value * (0.76 + buzz ** 5 * 2.6) + 1100 * buzz ** 12
+        (priority === 0 ? 1.1 : priority > 0 ? 1.03 : 1) * (plan?.adjust ?? 1) * (g.mode === "mini" ? (
+          // Hype lifts proven players a team still needs; it never adds flat money to weak lots.
+          a.value * (0.9 + 0.15 * buzz + (buzz > 0.9 && a.gap > 0 ? 0.6 * stats[id].strength : 0) + // Deep purses per open slot spend on needs rather than finish with idle money.
+          (a.gap > 0 ? Math.min(
+            0.6,
+            Math.max(0, team.cash / Math.max(1, 25 - team.ids.length) - 150) / 800
+          ) : 0))
         ) : a.value) * (0.7 + 0.74 * roll(key + "max"))
       )
     )
@@ -3807,8 +3813,8 @@ function analyst(g, t) {
     return stats[id].strength * plans[t][roles.indexOf(p.role)] + (p.role === need ? 0.22 : 0) + (p.owner === t ? 0.06 : 0) - (p.foreign ? 0.045 : 0) - p.base / Math.max(500, team.cash) * 0.34;
   };
   targets.sort((a, b) => evaluate(b) - evaluate(a));
-  const backups = gaps.some((x) => x.role === focus && x.gap > 0) ? targets.filter((i) => players[i].role === focus).slice(0, 2) : [];
-  const prospects = Array.from(/* @__PURE__ */ new Set([...backups, ...targets])).slice(0, 7);
+  const backups2 = gaps.some((x) => x.role === focus && x.gap > 0) ? targets.filter((i) => players[i].role === focus).slice(0, 2) : [];
+  const prospects = Array.from(/* @__PURE__ */ new Set([...backups2, ...targets])).slice(0, 7);
   const reserve = Math.min(
     Math.max(0, team.cash - 30 * Math.max(0, 17 - team.ids.length)),
     prospects.filter((i) => players[i].role !== focus).slice(0, 2).reduce((v, i) => v + players[i].base, 0)
@@ -3917,36 +3923,104 @@ function validate(e, t, report, r) {
     reason: r.reason.slice(0, 170),
     commentary: r.commentary.slice(0, 120),
     expires: g.sold.length + 10,
-    role: players[ids[0]].role
+    role: players[ids[0]].role,
+    model: typeof r.model === "string" ? r.model.slice(0, 60) : void 0
   };
 }
-var url = process.env.ARENA_LLM_URL;
-var model = process.env.ARENA_LLM_MODEL;
-var configured = Boolean(url && model);
-async function consult(report) {
+var env = typeof process === "undefined" ? {} : process.env;
+var endpoints = {
+  groq: "https://api.groq.com/openai/v1/chat/completions",
+  openrouter: "https://openrouter.ai/api/v1/chat/completions"
+};
+var keys = {
+  groq: env.GROQ_API_KEY,
+  openrouter: env.OPENROUTER_API_KEY
+};
+var groq = (model) => ({ provider: "groq", model });
+var free = (model) => ({ provider: "openrouter", model: model + ":free" });
+var roster = {
+  CSK: groq("openai/gpt-oss-120b"),
+  DC: groq("qwen/qwen3.8-27b"),
+  GT: groq("openai/gpt-oss-20b"),
+  KKR: free("nvidia/nemotron-3.5-super-vl"),
+  LSG: free("z-ai/glm-5.3"),
+  MI: free("google/gemma-4-31b-it"),
+  PBKS: free("google/gemma-4-26b-a4b-it"),
+  RCB: free("nvidia/nemotron-3.5-lightning"),
+  RR: groq("openai/gpt-oss-120b"),
+  SRH: groq("qwen/qwen3.8-27b")
+};
+var backups = [groq("openai/gpt-oss-20b"), groq("qwen/qwen3.8-27b"), groq("openai/gpt-oss-120b")];
+var legacy = env.ARENA_LLM_URL && env.ARENA_LLM_MODEL;
+var configured = Boolean(legacy || keys.groq || keys.openrouter);
+var instructions = "Advise one IPL auction franchise between lots. All money is in lakhs. Balance coverage, alternative supply, remaining cash and rival demand. Use the current lot only as market context. Rank up to 3 distinct future integer IDs from prospects. Explain how to pivot if the first choice becomes too expensive. Reply with only a JSON object with order (IDs), factor (valuation adjustment 0.85 to 1.15), reason (one short sentence to the owner), commentary (one short sentence about public market trends only). No price forecasts, fabricated facts or bid instructions.";
+function parse(text) {
+  const raw = String(text ?? "").replace(/```(json)?/g, "");
+  const json = raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1);
+  return JSON.parse(json);
+}
+async function ask2(url, key, body) {
   const response = await fetch(url, {
     method: "POST",
-    signal: AbortSignal.timeout(12e3),
+    signal: AbortSignal.timeout(16e3),
     headers: {
       "content-type": "application/json",
-      ...process.env.ARENA_LLM_KEY ? { Authorization: "Bearer " + process.env.ARENA_LLM_KEY } : {}
+      "X-Title": "Auction 27 Arena",
+      ...key ? { Authorization: "Bearer " + key } : {}
     },
-    body: JSON.stringify({
-      model,
+    body: JSON.stringify(body)
+  });
+  if (!response.ok) throw Error("Planner unavailable " + response.status);
+  return parse((await response.json()).choices?.[0]?.message?.content);
+}
+async function consult(report) {
+  const messages = [
+    { role: "system", content: instructions },
+    { role: "user", content: JSON.stringify(report) }
+  ];
+  if (legacy) {
+    const reply = await ask2(env.ARENA_LLM_URL, env.ARENA_LLM_KEY, {
+      model: env.ARENA_LLM_MODEL,
       temperature: 0.15,
       max_tokens: 300,
       response_format: { type: "json_object" },
-      messages: [
-        {
-          role: "system",
-          content: "Advise one IPL auction franchise between lots. All money is in lakhs. Balance coverage, alternative supply, remaining cash and rival demand. Use the current lot only as market context. Rank up to 3 distinct future integer IDs from prospects. Explain how to pivot if the first choice becomes too expensive. Reply JSON with order (IDs), factor (valuation adjustment 0.85 to 1.15), reason (one short sentence to the owner), commentary (one short sentence about public market trends only). No price forecasts, fabricated facts or bid instructions."
-        },
-        { role: "user", content: JSON.stringify(report) }
-      ]
-    })
-  });
-  if (!response.ok) throw Error("Planner unavailable");
-  return JSON.parse((await response.json()).choices[0].message.content);
+      messages
+    });
+    return { ...reply, model: env.ARENA_LLM_MODEL };
+  }
+  const chain = [roster[report.franchise], ...backups].filter((r, i, all) => keys[r.provider] && all.findIndex((x) => x.model === r.model) === i).slice(0, 3);
+  let failure = Error("No planner configured");
+  for (const route of chain) {
+    try {
+      const reply = await ask2(endpoints[route.provider], keys[route.provider], {
+        model: route.model,
+        temperature: 0.15,
+        max_tokens: 1500,
+        messages,
+        ...route.provider === "groq" ? route.model.includes("gpt-oss") ? { reasoning_effort: "low", response_format: { type: "json_object" } } : {} : { reasoning: { effort: "low" } }
+      });
+      return { ...reply, model: route.model.replace(":free", "").split("/").pop() };
+    } catch (err) {
+      failure = err;
+    }
+  }
+  throw failure;
+}
+var calls = [];
+var perAddress = /* @__PURE__ */ new Map();
+async function adviseRemote(body, address) {
+  if (!configured) throw Object.assign(Error("LLM planner not configured"), { status: 503 });
+  const report = body.report;
+  if (!report || typeof report !== "object" || !teamIds.includes(report.franchise) || !Array.isArray(report.prospects) || !report.prospects.length || report.prospects.length > 7 || !report.prospects.every((p) => Number.isInteger(p?.id)))
+    throw Object.assign(Error("Invalid report"), { status: 400 });
+  const now = Date.now(), mine = (perAddress.get(address) ?? []).filter((t) => now - t < 6e4), recent = calls.filter((t) => now - t < 6e4);
+  if (mine.length >= 30 || recent.length >= 240)
+    throw Object.assign(Error("Planner busy"), { status: 429 });
+  mine.push(now);
+  perAddress.set(address, mine);
+  calls.splice(0, calls.length, ...recent, now);
+  if (perAddress.size > 5e3) perAddress.clear();
+  return consult(report);
 }
 var windows = /* @__PURE__ */ new WeakMap();
 var inFlight = /* @__PURE__ */ new WeakSet();
@@ -3968,7 +4042,7 @@ function consultLater(e, now, run = consult) {
   if (!report.prospects.length) return;
   inFlight.add(e);
   void run(report).then((reply) => {
-    if (g.sold.length !== seen || g.teams[t].cash !== report.cash) return;
+    if (g.sold.length > seen + 2 || g.teams[t].cash !== report.cash) return;
     const advice = validate(e, t, report, reply);
     if (advice) {
       e.advice[t] = advice;
@@ -4093,9 +4167,19 @@ var port = Number(process.env.PORT || 3087);
       body += chunk;
       if (body.length > 16e3) throw Error("Request too large");
     }
-    res.end(JSON.stringify(dispatch(JSON.parse(body))));
+    const parsed = JSON.parse(body);
+    if (parsed?.action === "advise") {
+      const address = String(req.headers["x-forwarded-for"] ?? "").split(",")[0].trim() || req.socket.remoteAddress || "";
+      res.end(JSON.stringify(await adviseRemote(parsed, address)));
+      return;
+    }
+    res.end(JSON.stringify(dispatch(parsed)));
   } catch (err) {
-    res.writeHead(400);
+    res.writeHead(err?.status ?? 400);
     res.end(JSON.stringify({ error: err instanceof Error ? err.message : "Invalid request" }));
   }
-}).listen(port, "0.0.0.0", () => console.log("Arena room server on port " + port));
+}).listen(
+  port,
+  "0.0.0.0",
+  () => console.log("Arena room server on port " + port + (configured ? " \xB7 LLM planners on" : ""))
+);
