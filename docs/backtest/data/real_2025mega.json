@@ -1,0 +1,1291 @@
+{
+"sold": [
+{
+"name": "Noor Ahmad",
+"team": "CSK",
+"base": 200,
+"price": 1000,
+"lot": "Noor Ahmad"
+},
+{
+"name": "Ravichandaran Ashwin",
+"team": "CSK",
+"base": 200,
+"price": 975,
+"lot": "R Ashwin"
+},
+{
+"name": "Devon Conway",
+"team": "CSK",
+"base": 200,
+"price": 625,
+"lot": "Devon Conway"
+},
+{
+"name": "Syed Khaleel Ahmed",
+"team": "CSK",
+"base": 200,
+"price": 480,
+"lot": "Syed Khaleel Ahmed"
+},
+{
+"name": "Rachin Ravindra",
+"team": "CSK",
+"base": 150,
+"price": 400,
+"lot": "Rachin Ravindra"
+},
+{
+"name": "Anshul Kamboj",
+"team": "CSK",
+"base": 30,
+"price": 340,
+"lot": "Anshul Kamboj"
+},
+{
+"name": "Rahul Tripathi",
+"team": "CSK",
+"base": 75,
+"price": 340,
+"lot": "Rahul Tripathi"
+},
+{
+"name": "Sam Curran",
+"team": "CSK",
+"base": 200,
+"price": 240,
+"lot": "Sam Curran"
+},
+{
+"name": "Gurjapneet Singh",
+"team": "CSK",
+"base": 30,
+"price": 220,
+"lot": "Gurjapneet Singh"
+},
+{
+"name": "Nathan Ellis",
+"team": "CSK",
+"base": 125,
+"price": 200,
+"lot": "Nathan Ellis"
+},
+{
+"name": "Deepak Hooda",
+"team": "CSK",
+"base": 75,
+"price": 170,
+"lot": "Deepak Hooda"
+},
+{
+"name": "Jamie Overton",
+"team": "CSK",
+"base": 150,
+"price": 150,
+"lot": "Jamie Overton"
+},
+{
+"name": "Vijay Shankar",
+"team": "CSK",
+"base": 30,
+"price": 120,
+"lot": "Vijay Shankar"
+},
+{
+"name": "Vansh Bedi",
+"team": "CSK",
+"base": 30,
+"price": 55,
+"lot": "Vansh Bedi"
+},
+{
+"name": "Andre Siddarth",
+"team": "CSK",
+"base": 30,
+"price": 30,
+"lot": "Andre Siddarth"
+},
+{
+"name": "Shreyas Gopal",
+"team": "CSK",
+"base": 30,
+"price": 30,
+"lot": "Shreyas Gopal"
+},
+{
+"name": "Ramakrishna Ghosh",
+"team": "CSK",
+"base": 30,
+"price": 30,
+"lot": "Ramakrishna Ghosh"
+},
+{
+"name": "Kamlesh Nagarkoti",
+"team": "CSK",
+"base": 30,
+"price": 30,
+"lot": "Kamlesh Nagarkoti"
+},
+{
+"name": "Mukesh Choudhary",
+"team": "CSK",
+"base": 30,
+"price": 30,
+"lot": "Mukesh Choudhary"
+},
+{
+"name": "Shaik Rasheed",
+"team": "CSK",
+"base": 30,
+"price": 30,
+"lot": "Shaik Rasheed"
+},
+{
+"name": "KL Rahul",
+"team": "DC",
+"base": 200,
+"price": 1400,
+"lot": "KL Rahul"
+},
+{
+"name": "Mitchell Starc",
+"team": "DC",
+"base": 200,
+"price": 1175,
+"lot": "Mitchell Starc"
+},
+{
+"name": "T. Natarajan",
+"team": "DC",
+"base": 200,
+"price": 1075,
+"lot": "T. Natarajan"
+},
+{
+"name": "Jake Fraser-Mcgurk",
+"team": "DC",
+"base": 200,
+"price": 900,
+"lot": "Jake Fraser-Mcgurk"
+},
+{
+"name": "Mukesh Kumar",
+"team": "DC",
+"base": 200,
+"price": 800,
+"lot": "Mukesh Kumar"
+},
+{
+"name": "Harry Brook",
+"team": "DC",
+"base": 200,
+"price": 625,
+"lot": "Harry Brook"
+},
+{
+"name": "Ashutosh Sharma",
+"team": "DC",
+"base": 30,
+"price": 380,
+"lot": "Ashutosh Sharma"
+},
+{
+"name": "Mohit Sharma",
+"team": "DC",
+"base": 50,
+"price": 220,
+"lot": "Mohit Sharma"
+},
+{
+"name": "Faf Du Plessis",
+"team": "DC",
+"base": 200,
+"price": 200,
+"lot": "Faf Du Plessis"
+},
+{
+"name": "Sameer Rizvi",
+"team": "DC",
+"base": 30,
+"price": 95,
+"lot": "Sameer Rizvi"
+},
+{
+"name": "Donovan Ferreira",
+"team": "DC",
+"base": 75,
+"price": 75,
+"lot": "Donovan Ferreira"
+},
+{
+"name": "Dushmantha Chameera",
+"team": "DC",
+"base": 75,
+"price": 75,
+"lot": "Dushmantha Chameera"
+},
+{
+"name": "Vipraj Nigam",
+"team": "DC",
+"base": 30,
+"price": 50,
+"lot": "Vipraj Nigam"
+},
+{
+"name": "Karun Nair",
+"team": "DC",
+"base": 30,
+"price": 50,
+"lot": "Karun Nair"
+},
+{
+"name": "Madhav Tiwari",
+"team": "DC",
+"base": 30,
+"price": 40,
+"lot": "Madhav Tiwari"
+},
+{
+"name": "Tripurana Vijay",
+"team": "DC",
+"base": 30,
+"price": 30,
+"lot": "Tripurana Vijay"
+},
+{
+"name": "Manvanth Kumar L",
+"team": "DC",
+"base": 30,
+"price": 30,
+"lot": "Manvanth Kumar L"
+},
+{
+"name": "Ajay Mandal",
+"team": "DC",
+"base": 30,
+"price": 30,
+"lot": "Ajay Mandal"
+},
+{
+"name": "Darshan Nalkande",
+"team": "DC",
+"base": 30,
+"price": 30,
+"lot": "Darshan Nalkande"
+},
+{
+"name": "Rishabh Pant",
+"team": "LSG",
+"base": 200,
+"price": 2700,
+"lot": "Rishabh Pant"
+},
+{
+"name": "Avesh Khan",
+"team": "LSG",
+"base": 200,
+"price": 975,
+"lot": "Avesh Khan"
+},
+{
+"name": "Akash Deep",
+"team": "LSG",
+"base": 100,
+"price": 800,
+"lot": "Akash Deep"
+},
+{
+"name": "David Miller",
+"team": "LSG",
+"base": 100,
+"price": 750,
+"lot": "David Miller"
+},
+{
+"name": "Abdul Samad",
+"team": "LSG",
+"base": 30,
+"price": 420,
+"lot": "Abdul Samad"
+},
+{
+"name": "Mitchell Marsh",
+"team": "LSG",
+"base": 200,
+"price": 340,
+"lot": "Mitchell Marsh"
+},
+{
+"name": "Shahbaz Ahamad",
+"team": "LSG",
+"base": 100,
+"price": 240,
+"lot": "Shahbaz Ahamad"
+},
+{
+"name": "Aiden Markram",
+"team": "LSG",
+"base": 200,
+"price": 200,
+"lot": "Aiden Markram"
+},
+{
+"name": "Matthew Breetzke",
+"team": "LSG",
+"base": 75,
+"price": 75,
+"lot": "Matthew Breetzke"
+},
+{
+"name": "Shamar Joseph",
+"team": "LSG",
+"base": 75,
+"price": 75,
+"lot": "Shamar Joseph"
+},
+{
+"name": "M. Siddharth",
+"team": "LSG",
+"base": 30,
+"price": 75,
+"lot": "M. Siddharth"
+},
+{
+"name": "Arshin Kulkarni",
+"team": "LSG",
+"base": 30,
+"price": 30,
+"lot": "Arshin Kulkarni"
+},
+{
+"name": "Rajvardhan Hangargekar",
+"team": "LSG",
+"base": 30,
+"price": 30,
+"lot": "Rajvardhan Hangargekar"
+},
+{
+"name": "Yuvraj Chaudhary",
+"team": "LSG",
+"base": 30,
+"price": 30,
+"lot": "Yuvraj Chaudhary"
+},
+{
+"name": "Prince Yadav",
+"team": "LSG",
+"base": 30,
+"price": 30,
+"lot": "Prince Yadav"
+},
+{
+"name": "Akash Singh",
+"team": "LSG",
+"base": 30,
+"price": 30,
+"lot": "Akash Singh"
+},
+{
+"name": "Digvesh Singh",
+"team": "LSG",
+"base": 30,
+"price": 30,
+"lot": "Digvesh Singh"
+},
+{
+"name": "Himmat Singh",
+"team": "LSG",
+"base": 30,
+"price": 30,
+"lot": "Himmat Singh"
+},
+{
+"name": "Aryan Juyal",
+"team": "LSG",
+"base": 30,
+"price": 30,
+"lot": "Aryan Juyal"
+},
+{
+"name": "Trent Boult",
+"team": "MI",
+"base": 200,
+"price": 1250,
+"lot": "Trent Boult"
+},
+{
+"name": "Deepak Chahar",
+"team": "MI",
+"base": 200,
+"price": 925,
+"lot": "Deepak Chahar"
+},
+{
+"name": "Will Jacks",
+"team": "MI",
+"base": 200,
+"price": 525,
+"lot": "Will Jacks"
+},
+{
+"name": "Naman Dhir",
+"team": "MI",
+"base": 30,
+"price": 525,
+"lot": "Naman Dhir"
+},
+{
+"name": "Allah Ghazanfar",
+"team": "MI",
+"base": 75,
+"price": 480,
+"lot": "Allah Ghazanfar"
+},
+{
+"name": "Mitchell Santner",
+"team": "MI",
+"base": 200,
+"price": 200,
+"lot": "Mitchell Santner"
+},
+{
+"name": "Ryan Rickelton",
+"team": "MI",
+"base": 100,
+"price": 100,
+"lot": "Ryan Rickelton"
+},
+{
+"name": "Lizaad Williams",
+"team": "MI",
+"base": 75,
+"price": 75,
+"lot": "Lizaad Williams"
+},
+{
+"name": "Reece Topley",
+"team": "MI",
+"base": 75,
+"price": 75,
+"lot": "Reece Topley"
+},
+{
+"name": "Robin Minz",
+"team": "MI",
+"base": 30,
+"price": 65,
+"lot": "Robin Minz"
+},
+{
+"name": "Karn Sharma",
+"team": "MI",
+"base": 50,
+"price": 50,
+"lot": "Karn Sharma"
+},
+{
+"name": "Vignesh Puthur",
+"team": "MI",
+"base": 30,
+"price": 30,
+"lot": "Vignesh Puthur"
+},
+{
+"name": "Arjun Tendulkar",
+"team": "MI",
+"base": 30,
+"price": 30,
+"lot": "Arjun Tendulkar"
+},
+{
+"name": "Bevan John Jacobs",
+"team": "MI",
+"base": 30,
+"price": 30,
+"lot": "Bevan John Jacobs"
+},
+{
+"name": "Venkata Satyanarayana Penmetsa",
+"team": "MI",
+"base": 30,
+"price": 30,
+"lot": "Venkata Satyanarayana Penmetsa"
+},
+{
+"name": "Raj Angad Bawa",
+"team": "MI",
+"base": 30,
+"price": 30,
+"lot": "Raj Angad Bawa"
+},
+{
+"name": "Shrijith Krishnan",
+"team": "MI",
+"base": 30,
+"price": 30,
+"lot": "Shrijith Krishnan"
+},
+{
+"name": "Ashwani Kumar",
+"team": "MI",
+"base": 30,
+"price": 30,
+"lot": "Ashwani Kumar"
+},
+{
+"name": "Josh Hazlewood",
+"team": "RCB",
+"base": 200,
+"price": 1250,
+"lot": "Josh Hazlewood"
+},
+{
+"name": "Phil Salt",
+"team": "RCB",
+"base": 200,
+"price": 1150,
+"lot": "Phil Salt"
+},
+{
+"name": "Jitesh Sharma",
+"team": "RCB",
+"base": 100,
+"price": 1100,
+"lot": "Jitesh Sharma"
+},
+{
+"name": "Bhuvneshwar Kumar",
+"team": "RCB",
+"base": 200,
+"price": 1075,
+"lot": "Bhuvneshwar Kumar"
+},
+{
+"name": "Liam Livingstone",
+"team": "RCB",
+"base": 200,
+"price": 875,
+"lot": "Liam Livingstone"
+},
+{
+"name": "Rasikh Dar",
+"team": "RCB",
+"base": 30,
+"price": 600,
+"lot": "Rasikh Dar"
+},
+{
+"name": "Krunal Pandya",
+"team": "RCB",
+"base": 200,
+"price": 575,
+"lot": "Krunal Pandya"
+},
+{
+"name": "Tim David",
+"team": "RCB",
+"base": 200,
+"price": 300,
+"lot": "Tim David"
+},
+{
+"name": "Jacob Bethell",
+"team": "RCB",
+"base": 125,
+"price": 260,
+"lot": "Jacob Bethell"
+},
+{
+"name": "Suyash Sharma",
+"team": "RCB",
+"base": 30,
+"price": 260,
+"lot": "Suyash Sharma"
+},
+{
+"name": "Devdutt Padikkal",
+"team": "RCB",
+"base": 200,
+"price": 200,
+"lot": "Devdutt Padikkal"
+},
+{
+"name": "Nuwan Thushara",
+"team": "RCB",
+"base": 75,
+"price": 160,
+"lot": "Nuwan Thushara"
+},
+{
+"name": "Romario Shepherd",
+"team": "RCB",
+"base": 150,
+"price": 150,
+"lot": "Romario Shepherd"
+},
+{
+"name": "Lungisani Ngidi",
+"team": "RCB",
+"base": 100,
+"price": 100,
+"lot": "Lungisani Ngidi"
+},
+{
+"name": "Swapnil Singh",
+"team": "RCB",
+"base": 30,
+"price": 50,
+"lot": "Swapnil Singh"
+},
+{
+"name": "Mohit Rathee",
+"team": "RCB",
+"base": 30,
+"price": 30,
+"lot": "Mohit Rathee"
+},
+{
+"name": "Abhinandan Singh",
+"team": "RCB",
+"base": 30,
+"price": 30,
+"lot": "Abhinandan Singh"
+},
+{
+"name": "Swastik Chhikara",
+"team": "RCB",
+"base": 30,
+"price": 30,
+"lot": "Swastik Chhikara"
+},
+{
+"name": "Manoj Bhandage",
+"team": "RCB",
+"base": 30,
+"price": 30,
+"lot": "Manoj Bhandage"
+},
+{
+"name": "Ishan Kishan",
+"team": "SRH",
+"base": 200,
+"price": 1125,
+"lot": "Ishan Kishan"
+},
+{
+"name": "Mohammad Shami",
+"team": "SRH",
+"base": 200,
+"price": 1000,
+"lot": "Mohammed Shami"
+},
+{
+"name": "Harshal Patel",
+"team": "SRH",
+"base": 200,
+"price": 800,
+"lot": "Harshal Patel"
+},
+{
+"name": "Abhinav Manohar",
+"team": "SRH",
+"base": 30,
+"price": 320,
+"lot": "Abhinav Manohar"
+},
+{
+"name": "Rahul Chahar",
+"team": "SRH",
+"base": 100,
+"price": 320,
+"lot": "Rahul Chahar"
+},
+{
+"name": "Adam Zampa",
+"team": "SRH",
+"base": 200,
+"price": 240,
+"lot": "Adam Zampa"
+},
+{
+"name": "Simarjeet Singh",
+"team": "SRH",
+"base": 30,
+"price": 150,
+"lot": "Simarjeet Singh"
+},
+{
+"name": "Eshan Malinga",
+"team": "SRH",
+"base": 30,
+"price": 120,
+"lot": "Eshan Malinga"
+},
+{
+"name": "Brydon Carse",
+"team": "SRH",
+"base": 100,
+"price": 100,
+"lot": "Brydon Carse"
+},
+{
+"name": "Jaydev Unadkat",
+"team": "SRH",
+"base": 100,
+"price": 100,
+"lot": "Jaydev Unadkat"
+},
+{
+"name": "Kamindu Mendis",
+"team": "SRH",
+"base": 75,
+"price": 75,
+"lot": "Kamindu Mendis"
+},
+{
+"name": "Zeeshan Ansari",
+"team": "SRH",
+"base": 30,
+"price": 40,
+"lot": "Zeeshan Ansari"
+},
+{
+"name": "Sachin Baby",
+"team": "SRH",
+"base": 30,
+"price": 30,
+"lot": "Sachin Baby"
+},
+{
+"name": "Aniket Verma",
+"team": "SRH",
+"base": 30,
+"price": 30,
+"lot": "Aniket Verma"
+},
+{
+"name": "Atharva Taide",
+"team": "SRH",
+"base": 30,
+"price": 30,
+"lot": "Atharva Taide"
+},
+{
+"name": "Jofra Archer",
+"team": "RR",
+"base": 200,
+"price": 1250,
+"lot": "Jofra Archer"
+},
+{
+"name": "Tushar Deshpande",
+"team": "RR",
+"base": 100,
+"price": 650,
+"lot": "Tushar Deshpande"
+},
+{
+"name": "Wanindu Hasaranga",
+"team": "RR",
+"base": 200,
+"price": 525,
+"lot": "Wanindu Hasaranga"
+},
+{
+"name": "Maheesh Theekshana",
+"team": "RR",
+"base": 200,
+"price": 440,
+"lot": "Maheesh Theekshana"
+},
+{
+"name": "Nitish Rana",
+"team": "RR",
+"base": 150,
+"price": 420,
+"lot": "Nitish Rana"
+},
+{
+"name": "Fazalhaq Farooqi",
+"team": "RR",
+"base": 200,
+"price": 200,
+"lot": "Fazalhaq Farooqi"
+},
+{
+"name": "Kwena Maphaka",
+"team": "RR",
+"base": 75,
+"price": 150,
+"lot": "Kwena Maphaka"
+},
+{
+"name": "Akash Madhwal",
+"team": "RR",
+"base": 30,
+"price": 120,
+"lot": "Akash Madhwal"
+},
+{
+"name": "Vaibhav Suryavanshi",
+"team": "RR",
+"base": 30,
+"price": 110,
+"lot": "Vaibhav Suryavanshi"
+},
+{
+"name": "Shubham Dubey",
+"team": "RR",
+"base": 30,
+"price": 80,
+"lot": "Shubham Dubey"
+},
+{
+"name": "Yudhvir Charak",
+"team": "RR",
+"base": 30,
+"price": 35,
+"lot": "Yudhvir Charak"
+},
+{
+"name": "Ashok Sharma",
+"team": "RR",
+"base": 30,
+"price": 30,
+"lot": "Ashok Sharma"
+},
+{
+"name": "Kunal Rathore",
+"team": "RR",
+"base": 30,
+"price": 30,
+"lot": "Kunal Rathore"
+},
+{
+"name": "Kumar Kartikeya Singh",
+"team": "RR",
+"base": 30,
+"price": 30,
+"lot": "Kumar Kartikeya"
+},
+{
+"name": "Jos Buttler",
+"team": "GT",
+"base": 200,
+"price": 1575,
+"lot": "Jos Buttler"
+},
+{
+"name": "Mohammad Siraj",
+"team": "GT",
+"base": 200,
+"price": 1225,
+"lot": "Mohammed Siraj"
+},
+{
+"name": "Kagiso Rabada",
+"team": "GT",
+"base": 200,
+"price": 1075,
+"lot": "Kagiso Rabada"
+},
+{
+"name": "Prasidh Krishna",
+"team": "GT",
+"base": 200,
+"price": 950,
+"lot": "Prasidh Krishna"
+},
+{
+"name": "Washington Sundar",
+"team": "GT",
+"base": 200,
+"price": 320,
+"lot": "Washington Sundar"
+},
+{
+"name": "Sherfane Rutherford",
+"team": "GT",
+"base": 150,
+"price": 260,
+"lot": "Sherfane Rutherford"
+},
+{
+"name": "Gerald Coetzee",
+"team": "GT",
+"base": 125,
+"price": 240,
+"lot": "Gerald Coetzee"
+},
+{
+"name": "Glenn Phillips",
+"team": "GT",
+"base": 200,
+"price": 200,
+"lot": "Glenn Phillips"
+},
+{
+"name": "R. Sai Kishore",
+"team": "GT",
+"base": 75,
+"price": 200,
+"lot": "R. Sai Kishore"
+},
+{
+"name": "Mahipal Lomror",
+"team": "GT",
+"base": 50,
+"price": 170,
+"lot": "Mahipal Lomror"
+},
+{
+"name": "Gurnoor Singh Brar",
+"team": "GT",
+"base": 30,
+"price": 130,
+"lot": "Gurnoor Singh Brar"
+},
+{
+"name": "Mohd. Arshad Khan",
+"team": "GT",
+"base": 30,
+"price": 130,
+"lot": "Mohd. Arshad Khan"
+},
+{
+"name": "Karim Janat",
+"team": "GT",
+"base": 75,
+"price": 75,
+"lot": "Karim Janat"
+},
+{
+"name": "Jayant Yadav",
+"team": "GT",
+"base": 75,
+"price": 75,
+"lot": "Jayant Yadav"
+},
+{
+"name": "Ishant Sharma",
+"team": "GT",
+"base": 75,
+"price": 75,
+"lot": "Ishant Sharma"
+},
+{
+"name": "Kumar Kushagra",
+"team": "GT",
+"base": 30,
+"price": 65,
+"lot": "Kumar Kushagra"
+},
+{
+"name": "Kulwant Khejroliya",
+"team": "GT",
+"base": 30,
+"price": 30,
+"lot": "Kulwant Khejroliya"
+},
+{
+"name": "Manav Suthar",
+"team": "GT",
+"base": 30,
+"price": 30,
+"lot": "Manav Suthar"
+},
+{
+"name": "Anuj Rawat",
+"team": "GT",
+"base": 30,
+"price": 30,
+"lot": "Anuj Rawat"
+},
+{
+"name": "Nishant Sindhu",
+"team": "GT",
+"base": 30,
+"price": 30,
+"lot": "Nishant Sindhu"
+},
+{
+"name": "Venkatesh Iyer",
+"team": "KKR",
+"base": 200,
+"price": 2375,
+"lot": "Venkatesh Iyer"
+},
+{
+"name": "Anrich Nortje",
+"team": "KKR",
+"base": 200,
+"price": 650,
+"lot": "Anrich Nortje"
+},
+{
+"name": "Quinton De Kock",
+"team": "KKR",
+"base": 200,
+"price": 360,
+"lot": "Quinton De Kock"
+},
+{
+"name": "Angkrish Raghuvanshi",
+"team": "KKR",
+"base": 30,
+"price": 300,
+"lot": "Angkrish Raghuvanshi"
+},
+{
+"name": "Spencer Johnson",
+"team": "KKR",
+"base": 200,
+"price": 280,
+"lot": "Spencer Johnson"
+},
+{
+"name": "Moeen Ali",
+"team": "KKR",
+"base": 200,
+"price": 200,
+"lot": "Moeen Ali"
+},
+{
+"name": "Rahmanullah Gurbaz",
+"team": "KKR",
+"base": 200,
+"price": 200,
+"lot": "Rahmanullah Gurbaz"
+},
+{
+"name": "Vaibhav Arora",
+"team": "KKR",
+"base": 30,
+"price": 180,
+"lot": "Vaibhav Arora"
+},
+{
+"name": "Ajinkya Rahane",
+"team": "KKR",
+"base": 150,
+"price": 150,
+"lot": "Ajinkya Rahane"
+},
+{
+"name": "Rovman Powell",
+"team": "KKR",
+"base": 150,
+"price": 150,
+"lot": "Rovman Powell"
+},
+{
+"name": "Umran Malik",
+"team": "KKR",
+"base": 75,
+"price": 75,
+"lot": "Umran Malik"
+},
+{
+"name": "Manish Pandey",
+"team": "KKR",
+"base": 75,
+"price": 75,
+"lot": "Manish Pandey"
+},
+{
+"name": "Anukul Roy",
+"team": "KKR",
+"base": 30,
+"price": 40,
+"lot": "Anukul Roy"
+},
+{
+"name": "Luvnith Sisodia",
+"team": "KKR",
+"base": 30,
+"price": 30,
+"lot": "Luvnith Sisodia"
+},
+{
+"name": "Mayank Markande",
+"team": "KKR",
+"base": 30,
+"price": 30,
+"lot": "Mayank Markande"
+},
+{
+"name": "Shreyas Iyer",
+"team": "PBKS",
+"base": 200,
+"price": 2675,
+"lot": "Shreyas Iyer"
+},
+{
+"name": "Yuzvendra Chahal",
+"team": "PBKS",
+"base": 200,
+"price": 1800,
+"lot": "Yuzvendra Chahal"
+},
+{
+"name": "Arshdeep Singh",
+"team": "PBKS",
+"base": 200,
+"price": 1800,
+"lot": "Arshdeep Singh"
+},
+{
+"name": "Marcus Stoinis",
+"team": "PBKS",
+"base": 200,
+"price": 1100,
+"lot": "Marcus Stoinis"
+},
+{
+"name": "Marco Jansen",
+"team": "PBKS",
+"base": 125,
+"price": 700,
+"lot": "Marco Jansen"
+},
+{
+"name": "Nehal Wadhera",
+"team": "PBKS",
+"base": 30,
+"price": 420,
+"lot": "Nehal Wadhera"
+},
+{
+"name": "Glenn Maxwell",
+"team": "PBKS",
+"base": 200,
+"price": 420,
+"lot": "Glenn Maxwell"
+},
+{
+"name": "Priyansh Arya",
+"team": "PBKS",
+"base": 30,
+"price": 380,
+"lot": "Priyansh Arya"
+},
+{
+"name": "Josh Inglis",
+"team": "PBKS",
+"base": 200,
+"price": 260,
+"lot": "Josh Inglis"
+},
+{
+"name": "Azmatullah Omarzai",
+"team": "PBKS",
+"base": 150,
+"price": 240,
+"lot": "Azmatullah Omarzai"
+},
+{
+"name": "Lockie Ferguson",
+"team": "PBKS",
+"base": 200,
+"price": 200,
+"lot": "Lockie Ferguson"
+},
+{
+"name": "Vyshak Vijaykumar",
+"team": "PBKS",
+"base": 30,
+"price": 180,
+"lot": "Vyshak Vijaykumar"
+},
+{
+"name": "Yash Thakur",
+"team": "PBKS",
+"base": 30,
+"price": 160,
+"lot": "Yash Thakur"
+},
+{
+"name": "Harpreet Brar",
+"team": "PBKS",
+"base": 30,
+"price": 150,
+"lot": "Harpreet Brar"
+},
+{
+"name": "Aaron Hardie",
+"team": "PBKS",
+"base": 125,
+"price": 125,
+"lot": "Aaron Hardie"
+},
+{
+"name": "Vishnu Vinod",
+"team": "PBKS",
+"base": 30,
+"price": 95,
+"lot": "Vishnu Vinod"
+},
+{
+"name": "Xavier Bartlett",
+"team": "PBKS",
+"base": 75,
+"price": 80,
+"lot": "Xavier Bartlett"
+},
+{
+"name": "Kuldeep Sen",
+"team": "PBKS",
+"base": 75,
+"price": 80,
+"lot": "Kuldeep Sen"
+},
+{
+"name": "Pravin Dubey",
+"team": "PBKS",
+"base": 30,
+"price": 30,
+"lot": "Pravin Dubey"
+},
+{
+"name": "Pyla Avinash",
+"team": "PBKS",
+"base": 30,
+"price": 30,
+"lot": "Pyla Avinash"
+},
+{
+"name": "Suryansh Shedge",
+"team": "PBKS",
+"base": 30,
+"price": 30,
+"lot": "Suryansh Shedge"
+},
+{
+"name": "Musheer Khan",
+"team": "PBKS",
+"base": 30,
+"price": 30,
+"lot": "Musheer Khan"
+},
+{
+"name": "Harnoor Pannu",
+"team": "PBKS",
+"base": 30,
+"price": 30,
+"lot": "Harnoor Pannu"
+}
+],
+"unmatched": [],
+"purses": {
+"CSK": 5500,
+"DC": 7625,
+"GT": 6900,
+"KKR": 6300,
+"LSG": 6900,
+"MI": 4500,
+"PBKS": 11050,
+"RCB": 8300,
+"RR": 4100,
+"SRH": 4500
+}
+}

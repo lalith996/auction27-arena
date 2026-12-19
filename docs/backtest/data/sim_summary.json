@@ -1,0 +1,1880 @@
+{
+ "2027mini_cur": {
+  "real_spend_cr": 223.25,
+  "sim_spend_cr_median": 133.6,
+  "sim_spend_cr_p10_p90": [
+   118.8,
+   145.4
+  ],
+  "purse_cr": 295.6,
+  "real_sold": 68,
+  "sim_sold_median": 69.0,
+  "real_max_cr": 28.0,
+  "sim_max_cr_median": 9.0,
+  "sim_max_cr_p90": 10.5,
+  "real_top5_share": 0.4568868980963046,
+  "sim_top5_share": 0.2812943236165649,
+  "real_top10_avg_cr": 14.46,
+  "sim_top10_avg_cr": 5.9275,
+  "real_buys_over_10cr": 6,
+  "sim_buys_over_10cr_median": 0.0,
+  "real_buys_at_base_pct": 0.5882352941176471,
+  "sim_buys_at_base_pct": 0.3555750658472344,
+  "teams_under18_per_run": 0,
+  "spearman_sim_vs_real": 0.5082821645771096,
+  "spearman_rating_vs_real": 0.628731243200992,
+  "real_price_inside_sim_p10_p90_pct": 0.5,
+  "within_2x_pct": 0.5882352941176471,
+  "real_sold_but_sim_mostly_unsold": 49,
+  "median_abs_log2_error": 0.8662250565218567,
+  "same_team_as_sim_modal_buyer_pct": 0.10294117647058823,
+  "under": [
+   [
+    "Matheesha Pathirana",
+    28.0,
+    2.6,
+    0.52
+   ],
+   [
+    "Sonny Baker",
+    24.0,
+    2.4,
+    0.52
+   ],
+   [
+    "Siddharth Joon",
+    19.75,
+    0.3,
+    0.15
+   ],
+   [
+    "Bailapudi Yeswanth",
+    15.25,
+    0.625,
+    0.25
+   ],
+   [
+    "Nahid Rana",
+    15.0,
+    2.0,
+    0.5
+   ],
+   [
+    "Ben Stokes",
+    14.0,
+    3.0,
+    0.45
+   ],
+   [
+    "Dan Lawrence",
+    9.0,
+    2.8,
+    0.49
+   ],
+   [
+    "James Coles",
+    7.2,
+    1.3,
+    0.37
+   ]
+  ],
+  "over": [
+   [
+    "Shimron Hetmyer",
+    2.0,
+    8.75,
+    0.6
+   ],
+   [
+    "Avesh Khan",
+    3.2,
+    6.75,
+    0.53
+   ],
+   [
+    "Nitish Rana",
+    0.5,
+    3.9,
+    0.46
+   ],
+   [
+    "Deepak Chahar",
+    4.0,
+    7.25,
+    0.57
+   ],
+   [
+    "Rachin Ravindra",
+    2.0,
+    5.25,
+    0.61
+   ],
+   [
+    "Rahul Tripathi",
+    0.75,
+    2.2,
+    0.38
+   ]
+  ],
+  "sim_sells_real_unsold": [
+   [
+    "Devon Conway",
+    7.0,
+    1.0
+   ],
+   [
+    "Mujeeb Ur Rahman",
+    7.0,
+    1.0
+   ],
+   [
+    "Karun Nair",
+    4.2,
+    0.98
+   ],
+   [
+    "Maheesh Theekshana",
+    3.8,
+    1.0
+   ],
+   [
+    "Mayank Agarwal",
+    3.0,
+    0.97
+   ],
+   [
+    "Rahmanullah Gurbaz",
+    3.0,
+    1.0
+   ]
+  ],
+  "team_spend_corr": 0.806060606060606,
+  "team": {
+   "CSK": [
+    14.7,
+    16.925,
+    28.05
+   ],
+   "DC": [
+    36.8,
+    21.55,
+    39.5
+   ],
+   "GT": [
+    3.8,
+    4.175,
+    8.75
+   ],
+   "KKR": [
+    31.4,
+    13.825,
+    41.65
+   ],
+   "LSG": [
+    34.05,
+    18.125,
+    47.45
+   ],
+   "MI": [
+    30.1,
+    14.375,
+    30.25
+   ],
+   "PBKS": [
+    12.65,
+    9.0,
+    18.6
+   ],
+   "RCB": [
+    4.5,
+    3.925,
+    14.15
+   ],
+   "RR": [
+    25.7,
+    9.625,
+    27.05
+   ],
+   "SRH": [
+    29.55,
+    18.5,
+    40.15
+   ]
+  },
+  "scen": {
+   "random-moods": [
+    136.4,
+    9.25,
+    56
+   ],
+   "neutral": [
+    129.3,
+    8.62,
+    8
+   ],
+   "mood:Pace famine": [
+    134.8,
+    8.75,
+    8
+   ],
+   "mood:Spin-friendly season": [
+    130.9,
+    9.5,
+    8
+   ],
+   "mood:Finisher hunt": [
+    134.8,
+    10.5,
+    8
+   ],
+   "mood:All-rounder premium": [
+    134.8,
+    9.0,
+    8
+   ],
+   "mood:Youth movement": [
+    133.7,
+    8.75,
+    8
+   ],
+   "mood:Home core": [
+    130.4,
+    9.0,
+    8
+   ],
+   "mood:Tight purses": [
+    118.0,
+    7.75,
+    8
+   ],
+   "mood:Big-money room": [
+    143.2,
+    9.88,
+    8
+   ]
+  },
+  "runs": 128,
+  "rating_vs_real_with_history": [
+   57,
+   0.6554819566679952
+  ],
+  "rating_vs_real_no_history": [
+   11,
+   0.3749701088039061
+  ],
+  "big_real_buys_no_ipl_history": [
+   [
+    "Siddharth Joon",
+    19.75,
+    0.3,
+    0.15
+   ],
+   [
+    "Mahli Beardman",
+    4.4,
+    2.0,
+    0.38
+   ],
+   [
+    "Shahrukh Khan",
+    1.6,
+    0.3,
+    0.15
+   ],
+   [
+    "Dushmantha Chameera",
+    1.0,
+    0.0,
+    0.29
+   ],
+   [
+    "Daksh Kamra",
+    0.3,
+    0.0,
+    0.15
+   ]
+  ],
+  "spend_share_real": {
+   "Uncapped Indian": 0.333,
+   "Capped Indian": 0.069,
+   "Overseas": 0.598,
+   "Other": 0.544,
+   "Pacer": 0.456
+  },
+  "spend_share_sim": {
+   "Capped Indian": 0.223,
+   "Overseas": 0.614,
+   "Uncapped Indian": 0.156,
+   "Other": 0.705,
+   "Pacer": 0.295
+  },
+  "teams_short_with_cash_and_unsold_lots_per_run": 0.0,
+  "real_spend_over_purse": 0.7552435723951285,
+  "sim_spend_over_purse": 0.4519621109607578
+ },
+ "2027mini_need": {
+  "real_spend_cr": 223.25,
+  "sim_spend_cr_median": 183.15,
+  "sim_spend_cr_p10_p90": [
+   162.7,
+   200.05
+  ],
+  "purse_cr": 295.6,
+  "real_sold": 68,
+  "sim_sold_median": 69.0,
+  "real_max_cr": 28.0,
+  "sim_max_cr_median": 20.0,
+  "sim_max_cr_p90": 21.75,
+  "real_top5_share": 0.4568868980963046,
+  "sim_top5_share": 0.40874331653397866,
+  "real_top10_avg_cr": 14.46,
+  "sim_top10_avg_cr": 11.1625,
+  "real_buys_over_10cr": 6,
+  "sim_buys_over_10cr_median": 5.0,
+  "real_buys_at_base_pct": 0.5882352941176471,
+  "sim_buys_at_base_pct": 0.5942028985507246,
+  "teams_under18_per_run": 0,
+  "spearman_sim_vs_real": 0.5186011979661793,
+  "spearman_rating_vs_real": 0.628731243200992,
+  "real_price_inside_sim_p10_p90_pct": 0.5147058823529411,
+  "within_2x_pct": 0.5588235294117647,
+  "real_sold_but_sim_mostly_unsold": 46,
+  "median_abs_log2_error": 0.6685174936387854,
+  "same_team_as_sim_modal_buyer_pct": 0.058823529411764705,
+  "under": [
+   [
+    "Matheesha Pathirana",
+    28.0,
+    2.2,
+    0.52
+   ],
+   [
+    "Sonny Baker",
+    24.0,
+    2.0,
+    0.52
+   ],
+   [
+    "Siddharth Joon",
+    19.75,
+    0.3,
+    0.15
+   ],
+   [
+    "Bailapudi Yeswanth",
+    15.25,
+    0.4,
+    0.25
+   ],
+   [
+    "Nahid Rana",
+    15.0,
+    2.0,
+    0.5
+   ],
+   [
+    "Ben Stokes",
+    14.0,
+    2.0,
+    0.45
+   ],
+   [
+    "James Coles",
+    7.2,
+    0.75,
+    0.37
+   ],
+   [
+    "Dan Lawrence",
+    9.0,
+    2.6,
+    0.49
+   ]
+  ],
+  "over": [
+   [
+    "Shimron Hetmyer",
+    2.0,
+    19.75,
+    0.6
+   ],
+   [
+    "Rachin Ravindra",
+    2.0,
+    12.375,
+    0.61
+   ],
+   [
+    "Nitish Rana",
+    0.5,
+    8.25,
+    0.46
+   ],
+   [
+    "Shai Hope",
+    3.8,
+    6.0,
+    0.5
+   ],
+   [
+    "Abishek Porel",
+    3.0,
+    5.0,
+    0.45
+   ],
+   [
+    "Rahul Tripathi",
+    0.75,
+    2.3,
+    0.38
+   ]
+  ],
+  "sim_sells_real_unsold": [
+   [
+    "Devon Conway",
+    14.5,
+    1.0
+   ],
+   [
+    "Mujeeb Ur Rahman",
+    14.0,
+    1.0
+   ],
+   [
+    "Maheesh Theekshana",
+    13.0,
+    1.0
+   ],
+   [
+    "Rahmanullah Gurbaz",
+    7.125,
+    1.0
+   ],
+   [
+    "Allah Mohammad Ghazanfar",
+    5.25,
+    0.69
+   ],
+   [
+    "Karun Nair",
+    5.125,
+    1.0
+   ]
+  ],
+  "team_spend_corr": 0.7696969696969697,
+  "team": {
+   "CSK": [
+    14.7,
+    23.3,
+    28.05
+   ],
+   "DC": [
+    36.8,
+    30.7,
+    39.5
+   ],
+   "GT": [
+    3.8,
+    3.625,
+    8.75
+   ],
+   "KKR": [
+    31.4,
+    27.525,
+    41.65
+   ],
+   "LSG": [
+    34.05,
+    33.95,
+    47.45
+   ],
+   "MI": [
+    30.1,
+    13.875,
+    30.25
+   ],
+   "PBKS": [
+    12.65,
+    16.375,
+    18.6
+   ],
+   "RCB": [
+    4.5,
+    4.75,
+    14.15
+   ],
+   "RR": [
+    25.7,
+    14.35,
+    27.05
+   ],
+   "SRH": [
+    29.55,
+    14.95,
+    40.15
+   ]
+  },
+  "scen": {
+   "random-moods": [
+    182.9,
+    19.5,
+    56
+   ],
+   "neutral": [
+    180.8,
+    19.75,
+    8
+   ],
+   "mood:Pace famine": [
+    183.5,
+    20.25,
+    8
+   ],
+   "mood:Spin-friendly season": [
+    188.7,
+    20.88,
+    8
+   ],
+   "mood:Finisher hunt": [
+    182.2,
+    21.25,
+    8
+   ],
+   "mood:All-rounder premium": [
+    186.8,
+    19.5,
+    8
+   ],
+   "mood:Youth movement": [
+    185.7,
+    19.62,
+    8
+   ],
+   "mood:Home core": [
+    178.0,
+    18.5,
+    8
+   ],
+   "mood:Tight purses": [
+    160.6,
+    16.62,
+    8
+   ],
+   "mood:Big-money room": [
+    191.6,
+    21.62,
+    8
+   ]
+  },
+  "runs": 128,
+  "rating_vs_real_with_history": [
+   57,
+   0.6554819566679952
+  ],
+  "rating_vs_real_no_history": [
+   11,
+   0.3749701088039061
+  ],
+  "big_real_buys_no_ipl_history": [
+   [
+    "Siddharth Joon",
+    19.75,
+    0.3,
+    0.15
+   ],
+   [
+    "Mahli Beardman",
+    4.4,
+    2.0,
+    0.38
+   ],
+   [
+    "Shahrukh Khan",
+    1.6,
+    0.3,
+    0.15
+   ],
+   [
+    "Dushmantha Chameera",
+    1.0,
+    0.0,
+    0.29
+   ],
+   [
+    "Daksh Kamra",
+    0.3,
+    0.0,
+    0.15
+   ]
+  ],
+  "spend_share_real": {
+   "Uncapped Indian": 0.333,
+   "Capped Indian": 0.069,
+   "Overseas": 0.598,
+   "Other": 0.544,
+   "Pacer": 0.456
+  },
+  "spend_share_sim": {
+   "Capped Indian": 0.123,
+   "Overseas": 0.718,
+   "Uncapped Indian": 0.158,
+   "Other": 0.835,
+   "Pacer": 0.165
+  },
+  "teams_short_with_cash_and_unsold_lots_per_run": 0.0,
+  "real_spend_over_purse": 0.7552435723951285,
+  "sim_spend_over_purse": 0.6195872801082544
+ },
+ "2026mini_cur": {
+  "real_spend_cr": 215.45,
+  "sim_spend_cr_median": 109.65,
+  "sim_spend_cr_p10_p90": [
+   101.75,
+   118.15
+  ],
+  "purse_cr": 237.5,
+  "real_sold": 77,
+  "sim_sold_median": 74.0,
+  "real_max_cr": 25.2,
+  "sim_max_cr_median": 8.5,
+  "sim_max_cr_p90": 10.5,
+  "real_top5_share": 0.3926665119517289,
+  "sim_top5_share": 0.2724979043806752,
+  "real_top10_avg_cr": 12.5,
+  "sim_top10_avg_cr": 4.6275,
+  "real_buys_over_10cr": 5,
+  "sim_buys_over_10cr_median": 0.0,
+  "real_buys_at_base_pct": 0.6493506493506493,
+  "sim_buys_at_base_pct": 0.5135135135135135,
+  "teams_under18_per_run": 0,
+  "spearman_sim_vs_real": 0.5529329373966593,
+  "spearman_rating_vs_real": 0.619751031511944,
+  "real_price_inside_sim_p10_p90_pct": 0.4935064935064935,
+  "within_2x_pct": 0.5714285714285714,
+  "real_sold_but_sim_mostly_unsold": 54,
+  "median_abs_log2_error": 0.41503749927884376,
+  "same_team_as_sim_modal_buyer_pct": 0.16883116883116883,
+  "under": [
+   [
+    "Cameron Green",
+    25.2,
+    5.25,
+    0.62
+   ],
+   [
+    "Matheesha Pathirana",
+    18.0,
+    2.0,
+    0.64
+   ],
+   [
+    "Prashant Veer",
+    14.2,
+    0.0,
+    0.15
+   ],
+   [
+    "Kartik Sharma",
+    14.2,
+    0.3,
+    0.15
+   ],
+   [
+    "Liam Livingstone",
+    13.0,
+    2.3,
+    0.67
+   ],
+   [
+    "Auqib Dar",
+    8.4,
+    0.3,
+    0.15
+   ],
+   [
+    "Mustafizur Rahman",
+    9.2,
+    2.0,
+    0.63
+   ],
+   [
+    "Josh Inglis",
+    8.6,
+    2.4,
+    0.65
+   ]
+  ],
+  "over": [
+   [
+    "David Miller",
+    2.0,
+    5.75,
+    0.62
+   ],
+   [
+    "Akeal Hosein",
+    2.0,
+    4.8,
+    0.5
+   ],
+   [
+    "Ravi Bishnoi",
+    7.2,
+    8.5,
+    0.5
+   ],
+   [
+    "Rahul Tripathi",
+    0.75,
+    1.2,
+    0.38
+   ],
+   [
+    "Kuldeep Sen",
+    0.75,
+    1.2,
+    0.34
+   ],
+   [
+    "Ben Duckett",
+    2.0,
+    2.4,
+    0.47
+   ]
+  ],
+  "sim_sells_real_unsold": [
+   [
+    "Maheesh Theekshana",
+    3.6,
+    1.0
+   ],
+   [
+    "Alzarri Joseph",
+    3.0,
+    1.0
+   ],
+   [
+    "Devon Conway",
+    3.0,
+    1.0
+   ],
+   [
+    "Jake Fraser-McGurk",
+    2.6,
+    1.0
+   ],
+   [
+    "Daryl Mitchell",
+    2.4,
+    1.0
+   ],
+   [
+    "Daniel Lawrence",
+    2.2,
+    1.0
+   ]
+  ],
+  "team_spend_corr": 0.806060606060606,
+  "team": {
+   "CSK": [
+    41.0,
+    19.975,
+    43.4
+   ],
+   "DC": [
+    21.45,
+    8.6,
+    21.8
+   ],
+   "GT": [
+    10.95,
+    10.8,
+    12.9
+   ],
+   "KKR": [
+    63.85,
+    23.925,
+    64.3
+   ],
+   "LSG": [
+    18.4,
+    14.25,
+    22.9
+   ],
+   "MI": [
+    2.2,
+    2.6,
+    2.75
+   ],
+   "PBKS": [
+    8.0,
+    5.05,
+    11.5
+   ],
+   "RCB": [
+    16.15,
+    7.125,
+    16.4
+   ],
+   "RR": [
+    13.4,
+    5.425,
+    16.05
+   ],
+   "SRH": [
+    20.05,
+    9.275,
+    25.5
+   ]
+  },
+  "scen": {
+   "random-moods": [
+    111.0,
+    8.88,
+    56
+   ],
+   "neutral": [
+    108.3,
+    8.0,
+    8
+   ],
+   "mood:Pace famine": [
+    107.7,
+    8.25,
+    8
+   ],
+   "mood:Spin-friendly season": [
+    114.4,
+    10.12,
+    8
+   ],
+   "mood:Finisher hunt": [
+    111.9,
+    8.0,
+    8
+   ],
+   "mood:All-rounder premium": [
+    110.1,
+    8.0,
+    8
+   ],
+   "mood:Youth movement": [
+    107.5,
+    8.25,
+    8
+   ],
+   "mood:Home core": [
+    106.2,
+    9.5,
+    8
+   ],
+   "mood:Tight purses": [
+    99.7,
+    7.0,
+    8
+   ],
+   "mood:Big-money room": [
+    115.0,
+    9.12,
+    8
+   ]
+  },
+  "runs": 128,
+  "rating_vs_real_with_history": [
+   38,
+   0.7354112012348816
+  ],
+  "rating_vs_real_no_history": [
+   39,
+   0.2751970708432902
+  ],
+  "big_real_buys_no_ipl_history": [
+   [
+    "Prashant Veer",
+    14.2,
+    0.0,
+    0.15
+   ],
+   [
+    "Kartik Sharma",
+    14.2,
+    0.3,
+    0.15
+   ],
+   [
+    "Auqib Dar",
+    8.4,
+    0.3,
+    0.15
+   ],
+   [
+    "Mangesh Yadav",
+    5.2,
+    0.3,
+    0.15
+   ],
+   [
+    "Tejasvi Singh",
+    3.0,
+    0.3,
+    0.15
+   ]
+  ],
+  "spend_share_real": {
+   "Capped Indian": 0.112,
+   "Overseas": 0.594,
+   "Uncapped Indian": 0.294,
+   "Other": 0.758,
+   "Pacer": 0.242
+  },
+  "spend_share_sim": {
+   "Uncapped Indian": 0.111,
+   "Overseas": 0.661,
+   "Capped Indian": 0.227,
+   "Pacer": 0.254,
+   "Other": 0.746
+  },
+  "teams_short_with_cash_and_unsold_lots_per_run": 0.0,
+  "real_spend_over_purse": 0.907157894736842,
+  "sim_spend_over_purse": 0.4616842105263158
+ },
+ "2026mini_need": {
+  "real_spend_cr": 215.45,
+  "sim_spend_cr_median": 122.15,
+  "sim_spend_cr_p10_p90": [
+   113.35,
+   138.2
+  ],
+  "purse_cr": 237.5,
+  "real_sold": 77,
+  "sim_sold_median": 74.0,
+  "real_max_cr": 25.2,
+  "sim_max_cr_median": 10.75,
+  "sim_max_cr_p90": 13.0,
+  "real_top5_share": 0.3926665119517289,
+  "sim_top5_share": 0.3525153359869586,
+  "real_top10_avg_cr": 12.5,
+  "sim_top10_avg_cr": 6.635,
+  "real_buys_over_10cr": 5,
+  "sim_buys_over_10cr_median": 1.0,
+  "real_buys_at_base_pct": 0.6493506493506493,
+  "sim_buys_at_base_pct": 0.7123287671232876,
+  "teams_under18_per_run": 0,
+  "spearman_sim_vs_real": 0.5287046929694208,
+  "spearman_rating_vs_real": 0.619751031511944,
+  "real_price_inside_sim_p10_p90_pct": 0.5064935064935064,
+  "within_2x_pct": 0.5584415584415584,
+  "real_sold_but_sim_mostly_unsold": 55,
+  "median_abs_log2_error": 0.2630344058337938,
+  "same_team_as_sim_modal_buyer_pct": 0.18181818181818182,
+  "under": [
+   [
+    "Cameron Green",
+    25.2,
+    8.125,
+    0.62
+   ],
+   [
+    "Matheesha Pathirana",
+    18.0,
+    2.0,
+    0.64
+   ],
+   [
+    "Prashant Veer",
+    14.2,
+    0.0,
+    0.15
+   ],
+   [
+    "Kartik Sharma",
+    14.2,
+    0.3,
+    0.15
+   ],
+   [
+    "Liam Livingstone",
+    13.0,
+    2.0,
+    0.67
+   ],
+   [
+    "Auqib Dar",
+    8.4,
+    0.3,
+    0.15
+   ],
+   [
+    "Mustafizur Rahman",
+    9.2,
+    2.0,
+    0.63
+   ],
+   [
+    "Josh Inglis",
+    8.6,
+    2.0,
+    0.65
+   ]
+  ],
+  "over": [
+   [
+    "Akeal Hosein",
+    2.0,
+    10.25,
+    0.5
+   ],
+   [
+    "David Miller",
+    2.0,
+    7.5,
+    0.62
+   ],
+   [
+    "Ben Duckett",
+    2.0,
+    4.2,
+    0.47
+   ],
+   [
+    "Ravi Bishnoi",
+    7.2,
+    9.25,
+    0.5
+   ],
+   [
+    "Prithvi Shaw",
+    0.75,
+    0.8,
+    0.4
+   ],
+   [
+    "Rahul Tripathi",
+    0.75,
+    0.8,
+    0.38
+   ]
+  ],
+  "sim_sells_real_unsold": [
+   [
+    "Maheesh Theekshana",
+    6.125,
+    1.0
+   ],
+   [
+    "Devon Conway",
+    5.25,
+    1.0
+   ],
+   [
+    "Jake Fraser-McGurk",
+    4.0,
+    1.0
+   ],
+   [
+    "Alzarri Joseph",
+    2.2,
+    1.0
+   ],
+   [
+    "Daniel Lawrence",
+    2.0,
+    1.0
+   ],
+   [
+    "Daryl Mitchell",
+    2.0,
+    1.0
+   ]
+  ],
+  "team_spend_corr": 0.8303030303030303,
+  "team": {
+   "CSK": [
+    41.0,
+    23.625,
+    43.4
+   ],
+   "DC": [
+    21.45,
+    11.975,
+    21.8
+   ],
+   "GT": [
+    10.95,
+    10.5,
+    12.9
+   ],
+   "KKR": [
+    63.85,
+    23.8,
+    64.3
+   ],
+   "LSG": [
+    18.4,
+    17.825,
+    22.9
+   ],
+   "MI": [
+    2.2,
+    2.35,
+    2.75
+   ],
+   "PBKS": [
+    8.0,
+    4.6,
+    11.5
+   ],
+   "RCB": [
+    16.15,
+    6.925,
+    16.4
+   ],
+   "RR": [
+    13.4,
+    9.75,
+    16.05
+   ],
+   "SRH": [
+    20.05,
+    8.325,
+    25.5
+   ]
+  },
+  "scen": {
+   "random-moods": [
+    122.5,
+    10.75,
+    56
+   ],
+   "neutral": [
+    119.0,
+    9.75,
+    8
+   ],
+   "mood:Pace famine": [
+    129.7,
+    10.0,
+    8
+   ],
+   "mood:Spin-friendly season": [
+    121.4,
+    12.88,
+    8
+   ],
+   "mood:Finisher hunt": [
+    118.5,
+    10.5,
+    8
+   ],
+   "mood:All-rounder premium": [
+    124.0,
+    11.25,
+    8
+   ],
+   "mood:Youth movement": [
+    124.8,
+    10.75,
+    8
+   ],
+   "mood:Home core": [
+    124.3,
+    10.75,
+    8
+   ],
+   "mood:Tight purses": [
+    118.0,
+    8.38,
+    8
+   ],
+   "mood:Big-money room": [
+    135.1,
+    12.5,
+    8
+   ]
+  },
+  "runs": 128,
+  "rating_vs_real_with_history": [
+   38,
+   0.7354112012348816
+  ],
+  "rating_vs_real_no_history": [
+   39,
+   0.2751970708432902
+  ],
+  "big_real_buys_no_ipl_history": [
+   [
+    "Prashant Veer",
+    14.2,
+    0.0,
+    0.15
+   ],
+   [
+    "Kartik Sharma",
+    14.2,
+    0.3,
+    0.15
+   ],
+   [
+    "Auqib Dar",
+    8.4,
+    0.3,
+    0.15
+   ],
+   [
+    "Mangesh Yadav",
+    5.2,
+    0.3,
+    0.15
+   ],
+   [
+    "Tejasvi Singh",
+    3.0,
+    0.3,
+    0.15
+   ]
+  ],
+  "spend_share_real": {
+   "Capped Indian": 0.112,
+   "Overseas": 0.594,
+   "Uncapped Indian": 0.294,
+   "Other": 0.758,
+   "Pacer": 0.242
+  },
+  "spend_share_sim": {
+   "Uncapped Indian": 0.093,
+   "Overseas": 0.701,
+   "Capped Indian": 0.205,
+   "Pacer": 0.195,
+   "Other": 0.806
+  },
+  "teams_short_with_cash_and_unsold_lots_per_run": 0.0,
+  "real_spend_over_purse": 0.907157894736842,
+  "sim_spend_over_purse": 0.5143157894736842
+ },
+ "2025mega_cur": {
+  "real_spend_cr": 639.15,
+  "sim_spend_cr_median": 377.375,
+  "sim_spend_cr_p10_p90": [
+   343.2,
+   400.7
+  ],
+  "purse_cr": 656.75,
+  "real_sold": 182,
+  "sim_sold_median": 152.0,
+  "real_max_cr": 27.0,
+  "sim_max_cr_median": 12.25,
+  "sim_max_cr_p90": 14.5,
+  "real_top5_share": 0.17757959790346553,
+  "sim_top5_share": 0.13484632073103736,
+  "real_top10_avg_cr": 18.075,
+  "sim_top10_avg_cr": 8.6125,
+  "real_buys_over_10cr": 21,
+  "sim_buys_over_10cr_median": 2.0,
+  "real_buys_at_base_pct": 0.4230769230769231,
+  "sim_buys_at_base_pct": 0.2621320437342305,
+  "teams_under18_per_run": 1.1640625,
+  "spearman_sim_vs_real": 0.6807789931186745,
+  "spearman_rating_vs_real": 0.8080209427524194,
+  "real_price_inside_sim_p10_p90_pct": 0.23626373626373626,
+  "within_2x_pct": 0.3901098901098901,
+  "real_sold_but_sim_mostly_unsold": 87,
+  "median_abs_log2_error": 1.5846588393736094,
+  "same_team_as_sim_modal_buyer_pct": 0.04945054945054945,
+  "under": [
+   [
+    "Rishabh Pant",
+    27.0,
+    2.0,
+    0.74
+   ],
+   [
+    "Shreyas Iyer",
+    26.75,
+    2.0,
+    0.63
+   ],
+   [
+    "Venkatesh Iyer",
+    23.75,
+    2.2,
+    0.76
+   ],
+   [
+    "Yuzvendra Chahal",
+    18.0,
+    2.0,
+    0.85
+   ],
+   [
+    "Arshdeep Singh",
+    18.0,
+    2.0,
+    0.86
+   ],
+   [
+    "Jos Buttler",
+    15.75,
+    2.0,
+    0.84
+   ],
+   [
+    "KL Rahul",
+    14.0,
+    2.2,
+    0.88
+   ],
+   [
+    "Trent Boult",
+    12.5,
+    2.0,
+    0.71
+   ]
+  ],
+  "over": [
+   [
+    "Faf Du Plessis",
+    2.0,
+    11.375,
+    0.84
+   ],
+   [
+    "Sam Curran",
+    2.4,
+    9.375,
+    0.84
+   ],
+   [
+    "Ajinkya Rahane",
+    1.5,
+    8.25,
+    0.64
+   ],
+   [
+    "Krunal Pandya",
+    5.75,
+    9.5,
+    0.74
+   ],
+   [
+    "Manish Pandey",
+    0.75,
+    3.6,
+    0.46
+   ],
+   [
+    "Tim David",
+    3.0,
+    5.625,
+    0.72
+   ]
+  ],
+  "sim_sells_real_unsold": [
+   [
+    "Rilee Rossouw",
+    9.0,
+    1.0
+   ],
+   [
+    "Shardul Thakur",
+    5.75,
+    1.0
+   ],
+   [
+    "Prithvi Shaw",
+    4.6,
+    1.0
+   ],
+   [
+    "Mustafizur Rahman",
+    4.4,
+    1.0
+   ],
+   [
+    "Kyle Mayers",
+    4.0,
+    1.0
+   ],
+   [
+    "Adil Rashid",
+    3.8,
+    1.0
+   ]
+  ],
+  "team_spend_corr": 0.9118583155200969,
+  "team": {
+   "CSK": [
+    54.95,
+    26.625,
+    55.0
+   ],
+   "DC": [
+    72.8,
+    47.575,
+    76.25
+   ],
+   "GT": [
+    68.85,
+    45.525,
+    69.0
+   ],
+   "KKR": [
+    50.95,
+    33.45,
+    63.0
+   ],
+   "LSG": [
+    68.9,
+    39.175,
+    69.0
+   ],
+   "MI": [
+    44.8,
+    27.3,
+    45.0
+   ],
+   "PBKS": [
+    110.15,
+    53.975,
+    110.5
+   ],
+   "RCB": [
+    82.25,
+    56.8,
+    83.0
+   ],
+   "RR": [
+    40.7,
+    22.125,
+    41.0
+   ],
+   "SRH": [
+    44.8,
+    20.75,
+    45.0
+   ]
+  },
+  "scen": {
+   "random-moods": [
+    385.9,
+    12.5,
+    56
+   ],
+   "neutral": [
+    367.8,
+    10.75,
+    8
+   ],
+   "mood:Pace famine": [
+    383.7,
+    10.38,
+    8
+   ],
+   "mood:Spin-friendly season": [
+    372.5,
+    12.88,
+    8
+   ],
+   "mood:Finisher hunt": [
+    374.7,
+    12.75,
+    8
+   ],
+   "mood:All-rounder premium": [
+    377.8,
+    12.25,
+    8
+   ],
+   "mood:Youth movement": [
+    366.8,
+    12.62,
+    8
+   ],
+   "mood:Home core": [
+    372.3,
+    12.0,
+    8
+   ],
+   "mood:Tight purses": [
+    334.6,
+    10.0,
+    8
+   ],
+   "mood:Big-money room": [
+    391.5,
+    13.75,
+    8
+   ]
+  },
+  "runs": 128,
+  "rating_vs_real_with_history": [
+   128,
+   0.7716394092442738
+  ],
+  "rating_vs_real_no_history": [
+   54,
+   0.6515565369535078
+  ],
+  "big_real_buys_no_ipl_history": [
+   [
+    "Prasidh Krishna",
+    9.5,
+    2.0,
+    0.38
+   ],
+   [
+    "Wanindu Hasaranga",
+    5.25,
+    2.0,
+    0.38
+   ],
+   [
+    "Syed Khaleel Ahmed",
+    4.8,
+    2.0,
+    0.38
+   ],
+   [
+    "Allah Ghazanfar",
+    4.8,
+    0.75,
+    0.27
+   ],
+   [
+    "Priyansh Arya",
+    3.8,
+    0.0,
+    0.15
+   ]
+  ],
+  "spend_share_real": {
+   "Overseas": 0.4,
+   "Capped Indian": 0.471,
+   "Uncapped Indian": 0.129,
+   "Other": 0.641,
+   "Pacer": 0.359
+  },
+  "spend_share_sim": {
+   "Overseas": 0.569,
+   "Capped Indian": 0.378,
+   "Uncapped Indian": 0.051,
+   "Other": 0.681,
+   "Pacer": 0.319
+  },
+  "teams_short_with_cash_and_unsold_lots_per_run": 1.1640625,
+  "real_spend_over_purse": 0.973201370384469,
+  "sim_spend_over_purse": 0.5746098210886943
+ },
+ "2025mega_need": {
+  "real_spend_cr": 639.15,
+  "sim_spend_cr_median": 388.65,
+  "sim_spend_cr_p10_p90": [
+   345.45,
+   419.0
+  ],
+  "purse_cr": 656.75,
+  "real_sold": 182,
+  "sim_sold_median": 154.5,
+  "real_max_cr": 27.0,
+  "sim_max_cr_median": 8.5,
+  "sim_max_cr_p90": 9.75,
+  "real_top5_share": 0.17757959790346553,
+  "sim_top5_share": 0.09749064798915308,
+  "real_top10_avg_cr": 18.075,
+  "sim_top10_avg_cr": 7.0625,
+  "real_buys_over_10cr": 21,
+  "sim_buys_over_10cr_median": 0.0,
+  "real_buys_at_base_pct": 0.4230769230769231,
+  "sim_buys_at_base_pct": 0.3144586894586895,
+  "teams_under18_per_run": 0.9765625,
+  "spearman_sim_vs_real": 0.7626824500085966,
+  "spearman_rating_vs_real": 0.8080209427524194,
+  "real_price_inside_sim_p10_p90_pct": 0.24175824175824176,
+  "within_2x_pct": 0.46153846153846156,
+  "real_sold_but_sim_mostly_unsold": 85,
+  "median_abs_log2_error": 1.146390874613923,
+  "same_team_as_sim_modal_buyer_pct": 0.06593406593406594,
+  "under": [
+   [
+    "Shreyas Iyer",
+    26.75,
+    4.0,
+    0.63
+   ],
+   [
+    "Rishabh Pant",
+    27.0,
+    4.4,
+    0.74
+   ],
+   [
+    "Venkatesh Iyer",
+    23.75,
+    5.25,
+    0.76
+   ],
+   [
+    "Arshdeep Singh",
+    18.0,
+    5.75,
+    0.86
+   ],
+   [
+    "Jos Buttler",
+    15.75,
+    5.0,
+    0.84
+   ],
+   [
+    "Yuzvendra Chahal",
+    18.0,
+    8.0,
+    0.85
+   ],
+   [
+    "Josh Hazlewood",
+    12.5,
+    2.6,
+    0.49
+   ],
+   [
+    "Jofra Archer",
+    12.5,
+    3.2,
+    0.54
+   ]
+  ],
+  "over": [
+   [
+    "Faf Du Plessis",
+    2.0,
+    7.25,
+    0.84
+   ],
+   [
+    "Sam Curran",
+    2.4,
+    6.25,
+    0.84
+   ],
+   [
+    "Aiden Markram",
+    2.0,
+    5.25,
+    0.72
+   ],
+   [
+    "Adam Zampa",
+    2.4,
+    5.25,
+    0.57
+   ],
+   [
+    "Ajinkya Rahane",
+    1.5,
+    3.8,
+    0.64
+   ],
+   [
+    "Maheesh Theekshana",
+    4.4,
+    6.5,
+    0.68
+   ]
+  ],
+  "sim_sells_real_unsold": [
+   [
+    "Rilee Rossouw",
+    6.0,
+    1.0
+   ],
+   [
+    "David Warner",
+    5.25,
+    1.0
+   ],
+   [
+    "Mustafizur Rahman",
+    4.2,
+    1.0
+   ],
+   [
+    "Adil Rashid",
+    4.2,
+    1.0
+   ],
+   [
+    "Tabraiz Shamsi",
+    4.2,
+    1.0
+   ],
+   [
+    "Jonny Bairstow",
+    3.6,
+    1.0
+   ]
+  ],
+  "team_spend_corr": 0.9300954818304987,
+  "team": {
+   "CSK": [
+    54.95,
+    36.125,
+    55.0
+   ],
+   "DC": [
+    72.8,
+    40.125,
+    76.25
+   ],
+   "GT": [
+    68.85,
+    42.05,
+    69.0
+   ],
+   "KKR": [
+    50.95,
+    39.125,
+    63.0
+   ],
+   "LSG": [
+    68.9,
+    44.525,
+    69.0
+   ],
+   "MI": [
+    44.8,
+    33.675,
+    45.0
+   ],
+   "PBKS": [
+    110.15,
+    49.3,
+    110.5
+   ],
+   "RCB": [
+    82.25,
+    46.8,
+    83.0
+   ],
+   "RR": [
+    40.7,
+    27.125,
+    41.0
+   ],
+   "SRH": [
+    44.8,
+    23.15,
+    45.0
+   ]
+  },
+  "scen": {
+   "random-moods": [
+    393.4,
+    8.75,
+    56
+   ],
+   "neutral": [
+    376.8,
+    8.0,
+    8
+   ],
+   "mood:Pace famine": [
+    386.9,
+    7.62,
+    8
+   ],
+   "mood:Spin-friendly season": [
+    394.9,
+    9.5,
+    8
+   ],
+   "mood:Finisher hunt": [
+    391.4,
+    8.0,
+    8
+   ],
+   "mood:All-rounder premium": [
+    389.7,
+    9.38,
+    8
+   ],
+   "mood:Youth movement": [
+    375.9,
+    7.88,
+    8
+   ],
+   "mood:Home core": [
+    385.4,
+    9.0,
+    8
+   ],
+   "mood:Tight purses": [
+    343.2,
+    6.75,
+    8
+   ],
+   "mood:Big-money room": [
+    421.3,
+    9.12,
+    8
+   ]
+  },
+  "runs": 128,
+  "rating_vs_real_with_history": [
+   128,
+   0.7716394092442738
+  ],
+  "rating_vs_real_no_history": [
+   54,
+   0.6515565369535078
+  ],
+  "big_real_buys_no_ipl_history": [
+   [
+    "Prasidh Krishna",
+    9.5,
+    2.0,
+    0.38
+   ],
+   [
+    "Wanindu Hasaranga",
+    5.25,
+    2.8,
+    0.38
+   ],
+   [
+    "Syed Khaleel Ahmed",
+    4.8,
+    2.0,
+    0.38
+   ],
+   [
+    "Allah Ghazanfar",
+    4.8,
+    1.0,
+    0.27
+   ],
+   [
+    "Priyansh Arya",
+    3.8,
+    0.0,
+    0.15
+   ]
+  ],
+  "spend_share_real": {
+   "Overseas": 0.4,
+   "Capped Indian": 0.471,
+   "Uncapped Indian": 0.129,
+   "Other": 0.641,
+   "Pacer": 0.359
+  },
+  "spend_share_sim": {
+   "Overseas": 0.613,
+   "Capped Indian": 0.346,
+   "Uncapped Indian": 0.038,
+   "Other": 0.719,
+   "Pacer": 0.281
+  },
+  "teams_short_with_cash_and_unsold_lots_per_run": 0.9765625,
+  "real_spend_over_purse": 0.973201370384469,
+  "sim_spend_over_purse": 0.5917776931861439
+ }
+}
